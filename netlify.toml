@@ -1,4 +1,4 @@
 [build]
 base = "my-portfolio"
-publish = "my-portfolio/dist"
+publish = "dist"
 command = "npm run build"
