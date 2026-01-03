@@ -319,7 +319,7 @@ function App() {
               <div className="project-overlay">
                 <div className="project-buttons">
                   <a href="https://github.com/sidhushesank/confession_app" target="_blank" rel="noopener noreferrer" className="btn-github"><span>GitHub</span></a>
-                  <a href="#" className="btn-live"><span>Live Demo</span></a>
+                  <a href="https://confession-app-blush.vercel.app/" className="btn-live"><span>Live Demo</span></a>
                 </div>
               </div>
             </div>
